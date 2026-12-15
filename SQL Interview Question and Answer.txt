@@ -1,0 +1,118 @@
+SQL Interview Question and Answer
+
+1. What is the difference between SQL and MySQL?
+SQL is a query language  used to talk to database while MySQL is a specific RDBMS that uses SQL.
+
+2. What is a Database?
+A database is an organized collection of data that we can easily store, access, and manage.
+
+3. What are the five types of SQL commands?
+DDL: ( Data Definition Language) define table structure using CREATE, ALTER,DROP and TRUNCATE.
+DML:(Data Manipulation Language) manages table data using INSERT,UPDATE  and DELETE.
+DQL:(Data Query Language) fetches data from table using SELECT
+DCL:(Data Control Language) controls users permission using GRANT and REVOKE.
+TCL: (Transaction Control Language) manages transaction using COMMIT, ROLLBACK and SAVEPOINT.
+
+4. What is a Primary Key?
+A Primary Key is a column that uniquely identifies each record in a table and does not allow NULL or duplicate values.
+
+5. What is a Foreign Key?
+A Foreign Key is a column that connects two tables by referring to a key in another table.
+
+6. What is a UNIQUE Key?
+A UNIQUE Key ensures that all values in a column are different and does not allow duplicate values.
+
+7. What is the difference between Primary Key and UNIQUE Key?
+- Primary Key: Does not allow duplicate or NULL values.
+- UNIQUE Key: Does not allow duplicate values, but can allow NULL values in MySQL.
+
+8. What is NOT NULL Constraint?
+NOT NULL is a constraint that does not allow a column to store NULL values.
+
+9. What is DEFAULT Constraint?
+DEFAULT constraint automatically inserts a predefined value when no value is provided for a column.
+
+10. What is Auto Increment in SQL?
+AUTO_INCREMENT automatically generates a new number for a column whenever a new record is inserted.
+
+11. What is the difference between CHAR and VARCHAR?
+- CHAR: Stores fixed-length characters.
+- VARCHAR: Stores variable-length characters.
+
+12. What is the difference between DELETE, TRUNCATE, and DROP?
+- DELETE: Removes selected rows or all rows from a table.
+- TRUNCATE: Removes all rows but keeps the table structure.
+- DROP: Removes the complete table, including its structure.
+
+13. What is the difference between IN and EXISTS?
+IN: check if a value matches any items in a list or subquery.
+EXISTS: check if a subquery return at least one matching row.
+
+14. What is the difference between WHERE and HAVING?
+- WHERE: Filters individual rows before grouping.
+- HAVING: Filters groups after GROUP BY.
+
+15. What is the use of LIMIT and OFFSET in SQL?
+- LIMIT: Specifies how many rows to display.
+k Specifies how many rows to skip before displaying results.
+
+16. What is CASE Statement in SQL?
+The case statement is used to apply conditions in SQL and return the different values based on those conditions.
+
+17. What is transaction in sql ?
+A transaction is a group of SQL operations performed as a single unit of work.
+
+18. What is the difference COMMIT and ROLLBACK ?
+COMMIT  permanently save changes, while Rollback undoes uncommitted changes .
+
+19. What is Savepoint?
+savepoint create a temporary point inside a transaction to which we can roll back.
+
+20. What are Joins in sql? tell me the difference between join and union.
+join combine columns from multiple tables , while union combines rows from multiple SELECT queries .
+
+21. What is INNER JOIN ?
+INNER JOIN return only matching records from the both tables.
+
+22. What is Left JOIN  and Left ANTI join ?
+Left join: return all records from the left table and matching records from the right table .
+Left anti join : return only records from the left table that  have no match in the  right table .
+
+23. What is right join and right anti join ?
+right join: return all records from the right table and matching records from the left table .
+
+right anti join: return only records from the right table that have no match n the left table .
+
+24. What is full join?
+full join return all records from both tables, including matching and non-matching records.
+NOTE: MySQL does not directly support full outer join .
+
+25. What is self join?
+Self join is used to join a table with itself .
+
+26. What is cross join ?
+cross join return every possible combination of rows from the table
+
+27. what is the difference between union and union all?
+union remove duplicate records, while union all keeps duplicate records.
+
+28. what is trigger in sql ? tell me all type of trigger .
+A trigger is a stored program that  automatically executes when a specific  db event occurs.
+Type of trigger in MySQL:
+Before insert
+After insert
+Before Update
+After Update
+Before Delete
+After Delete
+
+29. What is the difference between GROUP BY and ORDER BY?
+GROUP BY groups rows with the same values, while ORDER BY sorts records in ascending or descending order.
+
+30. What is Subquery (Nested Query)?
+A Subquery is a query written inside another SQL query to get data used by the main query.
+
+31. what is view in MySQL ?
+A view is a saved query that works like a virtual table.
+
+ 
